@@ -1,0 +1,31 @@
+{
+  "default_world": "delivery-arena",
+  "worlds": [
+    {
+      "id": "delivery-arena",
+      "label": "Delivery arena",
+      "bounds": {
+        "minimum_x_mm": -1524,
+        "minimum_y_mm": -609.6,
+        "maximum_x_mm": 1524,
+        "maximum_y_mm": 609.6
+      },
+      "initial_pose": {
+        "x_mm": -1224,
+        "y_mm": 0,
+        "heading_rad": 0
+      },
+      "obstacles": [],
+      "markers": [
+        {
+          "type": "start_box",
+          "minimum_x_mm": -1304,
+          "minimum_y_mm": -80,
+          "maximum_x_mm": -1144,
+          "maximum_y_mm": 80,
+          "label": "Start"
+        }
+      ]
+    }
+  ]
+}
